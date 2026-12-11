@@ -3,8 +3,7 @@
 <a href="http://aeciopires.com"><img alt="Website" src="https://img.shields.io/badge/website-aeciopires.com-orange?style=flat&logo=google-chrome"></a>
 <a href="https://www.linkedin.com/in/aeciopires/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-AecioPires-blue?style=flat&logo=linkedin"></a>
 <a href="https://gist.github.com/aeciopires"><img alt="Website" src="https://img.shields.io/badge/website-gist-orange?style=flat&logo=google-chrome"></a>
-![visitors](https://komarev.com/ghpvc/?username=aeciopires&color=blue)
-
+![visitors](https://komarev.com/ghpvc/?username=aeciopires&color=blue) 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aeciopires)
 
 <!--![Aécio Pires stats](https://github-readme-stats.vercel.app/api?username=aeciopires&show_icons=true&theme=dracula&include_all_commits=true&show=reviews,discussions_answered,prs_merged,prs_merged_percentage)-->
@@ -25,6 +24,8 @@
 ℹ️ For more information see my resume on the [Linkedin](https://www.linkedin.com/in/aeciopires).
 
 💬 For [contact](http://blog.aeciopires.com/contato)
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aeciopires)
 
 # 💻 Tech Stack:
 
@@ -53,3 +54,4 @@ AI Tools/Services:
 - 📖 [De A a Zabbix](https://novatec.com.br/livros/zabbix) (2015)
 - 📖 [Plataforma de Intercâmbio de Conteúdos Digitais](https://pt.scribd.com/doc/123206365/Plataforma-de-Intercambio-de-Conteudos-Digitais) (2014)
 
+<a href="https://buymeacoffee.com/aeciopires" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50"></a>
