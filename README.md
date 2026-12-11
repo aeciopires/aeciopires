@@ -5,6 +5,8 @@
 <a href="https://gist.github.com/aeciopires"><img alt="Website" src="https://img.shields.io/badge/website-gist-orange?style=flat&logo=google-chrome"></a>
 ![visitors](https://komarev.com/ghpvc/?username=aeciopires&color=blue)
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aeciopires)
+
 <!--![Aécio Pires stats](https://github-readme-stats.vercel.app/api?username=aeciopires&show_icons=true&theme=dracula&include_all_commits=true&show=reviews,discussions_answered,prs_merged,prs_merged_percentage)-->
 [![Aecio Pires GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=aeciopires&show_icons=true&theme=dracula&include_all_commits=true&show=reviews,discussions_answered,prs_merged,prs_merged_percentage)](https://github.com/pranesh-2005/github-readme-stats-fast)
 
